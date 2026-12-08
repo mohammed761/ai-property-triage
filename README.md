@@ -1,3 +1,5 @@
+AI-assisted real-estate listing analysis built for the AI Engineering Bootcamp (NorthMed Innovation Center, 2026). A RAG service (Sentence Transformers + ChromaDB) retrieves similar listings, an EfficientNet service scores room type and condition from photos, a LangGraph agent routes each question to the right service, NeMo Guardrails validates input and output, and n8n orchestrates the flow. Everything runs in Docker Compose.
+
 # AI Property Triage
 
 Local Docker Compose stack for the AI Property Triage services and n8n Layer 2 orchestration.
