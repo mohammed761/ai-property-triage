@@ -34,7 +34,7 @@ def escape_text(value, fallback="Not specified"):
 
 # Isolated Cloud Asset Storage Engine (ImgBB Integration)
 def upload_image_to_url(uploaded_file):
-    imgbb_key = os.getenv("IMGBB_API_KEY", "a1fe0fb0e0184f9afbf6599e9bbb0a39")
+    imgbb_key = os.getenv("IMGBB_API_KEY", "").strip()
 
     if imgbb_key == "YOUR_IMGBB_API_KEY_HERE" or not imgbb_key:
         st.error("ASSET ENGINE ERROR: Valid IMGBB_API_KEY configuration missing.")
